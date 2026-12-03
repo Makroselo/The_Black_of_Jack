@@ -297,7 +297,7 @@
             this.DoubleBuffered = true;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "Form1";
-            this.Text = "Jack The Black _ By SelimÇetin ";
+            this.Text = "Jack The Black _ By Makroselo";
             this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.BtnStart)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.BtnCustom)).EndInit();
